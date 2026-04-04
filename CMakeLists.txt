@@ -17,5 +17,6 @@ add_executable(tesa-prop src/main.cpp
     src/propagation/utils.cpp
 )
 
-set(SIZE_MACRO "4096" CACHE STRING "Macro to set bit_set size to")
-add_compile_definitions(SIZE_MACRO=${SIZE_MACRO})
+set(SIZE_MACRO "" CACHE STRING "Macro to set bit_set size to")
+set(NUM_MATMULS "" CACHE STRING "Macro to set number of matmuls to")
+add_compile_definitions(SIZE_MACRO=${SIZE_MACRO} NUM_MATMULS=${NUM_MATMULS})
